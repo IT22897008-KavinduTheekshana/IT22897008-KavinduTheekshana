@@ -4,7 +4,14 @@
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=it22897008-kavindutheekshana&label=Profile%20views&color=0e75b6&style=flat" alt="it22897008-kavindutheekshana" /> </p>
 
-<picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
+<picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me 
+<h3 align="left">🌐 My Portfolio</h3>
+
+<p align="left">
+  <a href="https://portfolio-blush-three-m23nx18m74.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 ---------------------
 
 <picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
